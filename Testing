@@ -253,8 +253,8 @@ end
 -- */  About Tab  /* --
 do
 	local AboutTab = Window:Tab({
-		Title = "About WindUI",
-		Desc = "Description Example",
+		Title = "About Bss-Tools",
+		Desc = "Best bss script ever",
 		Icon = "solar:info-square-bold",
 		IconColor = Grey,
 		IconShape = "Square",
