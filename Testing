@@ -83,7 +83,7 @@ local Window = WindUI:CreateWindow({
 	HideSearchBar = false,
 
 	OpenButton = {
-		Title = "Bss-Tools", -- can be changed
+		Title = "", -- can be changed
 		CornerRadius = UDim.new(1, 0), -- fully rounded
 		StrokeThickness = 3, -- removing outline
 		Enabled = true, -- enable or disable openbutton
@@ -98,7 +98,7 @@ local Window = WindUI:CreateWindow({
 	},
 	Topbar = {
 		Height = 44,
-		ButtonsType = "Default", -- Default or Mac
+		ButtonsType = "Mac", -- Default or Mac
 	},
 })
 
@@ -107,7 +107,7 @@ local Window = WindUI:CreateWindow({
 --Window:SetUIScale(.8)
 
 -- */  Tags  /* --
-do
+--[[do
 	Window:Tag({
 		Title = "v" .. WindUI.Version,
 		Icon = "github",
@@ -115,7 +115,7 @@ do
 		Border = true,
 	})
 end
-
+]]--
 -- */  Colors  /* --
 local Purple = Color3.fromHex("#7775F2")
 local Yellow = Color3.fromHex("#ECA201")
