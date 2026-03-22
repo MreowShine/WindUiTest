@@ -254,7 +254,7 @@ end
 do
 	local AboutTab = Window:Tab({
 		Title = "About Bss-Tools",
-		Desc = "Best bss script ever",
+		Desc = "Do we need say anything here?",
 		Icon = "solar:info-square-bold",
 		IconColor = Grey,
 		IconShape = "Square",
@@ -262,7 +262,7 @@ do
 	})
 
 	local AboutSection = AboutTab:Section({
-		Title = "About WindUI",
+		Title = "About Bss-Tools",
 	})
 
 	AboutSection:Image({
@@ -274,7 +274,7 @@ do
 	AboutSection:Space({ Columns = 3 })
 
 	AboutSection:Section({
-		Title = "What is WindUI?",
+		Title = "What is Bss-Tools?",
 		TextSize = 24,
 		FontWeight = Enum.FontWeight.SemiBold,
 	})
@@ -282,7 +282,7 @@ do
 	AboutSection:Space()
 
 	AboutSection:Section({
-		Title = "WindUI is a stylish, open-source UI (User Interface) library specifically designed for Roblox Script Hubs.\nDeveloped by Footagesus (.ftgs, Footages).\nIt aims to provide developers with a modern, customizable, and easy-to-use toolkit for creating visually appealing interfaces within Roblox.\nThe project is primarily written in Lua (Luau), the scripting language used in Roblox.",
+		Title = "BSS Tools is a powerful, feature-rich utility script specifically designed for Bee Swarm Simulator, built with a smart task system that automates and prioritizes actions efficiently, optimized for peak performance ensuring smooth and lag-free gameplay at all times.",
 		TextSize = 18,
 		TextTransparency = 0.35,
 		FontWeight = Enum.FontWeight.Medium,
@@ -293,7 +293,7 @@ do
 	-- Default buttons
 
 	AboutTab:Button({
-		Title = "Export WindUI JSON (copy)",
+		Title = "Export Playerfile JSON (copy)",
 		Color = Color3.fromHex("#a2ff30"),
 		Justify = "Center",
 		IconAlign = "Left",
