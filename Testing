@@ -83,7 +83,7 @@ local Window = WindUI:CreateWindow({
 	HideSearchBar = false,
 
 	OpenButton = {
-		Title = "Open .ftgs hub UI", -- can be changed
+		Title = "Bss-Tools", -- can be changed
 		CornerRadius = UDim.new(1, 0), -- fully rounded
 		StrokeThickness = 3, -- removing outline
 		Enabled = true, -- enable or disable openbutton
@@ -98,7 +98,7 @@ local Window = WindUI:CreateWindow({
 	},
 	Topbar = {
 		Height = 44,
-		ButtonsType = "Mac", -- Default or Mac
+		ButtonsType = "Default", -- Default or Mac
 	},
 })
 
